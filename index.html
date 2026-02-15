@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>San Valentin Carta 1v</title>
+</head>
+<body>
+<audio id="musica" loop>
+    <source src="Audio/1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    const musica = document.getElementById("musica");
+
+    // volumen romántico suave
+    musica.volume = 0.4;
+
+    // se activa al primer clic en cualquier parte
+    document.addEventListener("click", function () {
+        musica.play();
+    }, { once: true });
+</script>
+    <h1>¡Feliz San Valentín! ❤️</h1>
+    <div class="contenedor">
+        <div class="envoltura-sobre">
+            <div class="sobre">
+                <div class="carta">
+                    <div class="contenido">
+                        <strong> Para Evencita ❤️ </strong>
+                        <p>
+                            Evencita, dulce como primavera, llegaste a mi vida de una manera sincera. Hoy es  <strong>San Valentín</strong>, el día oficial de los <em>corazones</em>, el <em>chocolate</em> y las declaraciones de amor dramáticas (como en las telenovelas) quiero decirte con total claridad: <code> Así que como soy pobre tuve que robar este codigo para mandartelo JSJSJS</code>. No solo me gustó verte jugar , si no tu  "<strong> Tu risa, tu voz, tu forma de hablar… </strong>"  Y sobre todo, <strong> eres hermosa… pero más que eso, eres especial, y eso es lo que realmente me tiene enamorado ❤️</strong>. Para ser honesto yo no soy muy bueno para escribir estas cursilerias si supieras que Chatgp me esta ayudando JAJA pero aqui ando haciendote este pequeño y diminuto detalle. <br> <strong>Feliz San Valentín</strong>, <em> Evencita </em>. <br> Con mucho <strong>código</strong> (y <strong>amor</strong>), <br> Atentamente: Tu programador Luisillo   <br> <span style="font-size: 0.9em; color: grey;"> </span> <br> <code> </code>
+                        </p>
+                    </div>
+                </div>
+            </div> 
+            <div class="corazon"></div>
+            <div class="solapa-derecha"></div>
+            <div class="solapa-izquierda"></div>
+        </div>
+    </div>
+    <!-- <script src="script_v2.js"></script> -->
+     <script src="script_v2.js"></script>
+</body>
+</html>
